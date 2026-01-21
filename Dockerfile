@@ -20,8 +20,6 @@ COPY . .
 # Learn more here: https://nextjs.org/telemetry
 # Uncomment the following line in case you want to disable telemetry during the build.
 ENV NEXT_TELEMETRY_DISABLED 1
-ENV NEXT_PUBLIC_SUPABASE_URL=https://abtvhhbfxrqdpsssrvhu.supabase.co
-ENV NEXT_PUBLIC_SUPABASE_ANON_KEY=sb_publishable_jLnl9saHQbvcU_mF3uW7CQ_LJ2nP_fi
 
 RUN npm run build
 

@@ -48,10 +48,9 @@ export async function updateSession(request: NextRequest) {
 
     // Teacher Protected Routes
     if (path.startsWith('/teacher') && !path.startsWith('/teacher/login')) {
-        // if (!user) {
-        //     return NextResponse.redirect(new URL('/teacher/login', request.url))
-        // }
-        // Ideally check if user is a teacher here via DB query or metadata
+        if (!user) {
+            return NextResponse.redirect(new URL('/teacher/login', request.url))
+        }
     }
 
     // Student Protected Routes
