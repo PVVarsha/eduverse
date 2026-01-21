@@ -1,11 +1,14 @@
 ---
-title: Eduverse
-emoji: 🌍
-colorFrom: pink
+title: EduVerse
+emoji: 📚
+colorFrom: green
 colorTo: blue
 sdk: docker
 pinned: false
-license: apache-2.0
+app_port: 7860
 ---
 
-Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
+# EduAssist
+
+An AI-powered educational assistant for teachers and students.
+Built with Next.js, Supabase, and OpenAI.
